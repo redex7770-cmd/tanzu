@@ -1,0 +1,9 @@
+how to run "tanzu gmail"
+
+cd tanzu
+
+
+chmod +x tanzu.py
+
+
+python3 tanzu.py
